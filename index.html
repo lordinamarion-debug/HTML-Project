@@ -1,27 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Styled by Marion is a clothing business at KNUST, Kumasi, selling outfits for Ghanaian women with delivery nationwide.">
+  <meta name="description" content="Styled by Marion is a clothing business at KNUST, Kumasi, selling outfits for Ghanaian women with delivery nationwide.">
   <title>Styled by Marion | Home</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">Styled <span>by</span> Marion</a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="clothing.html">Clothing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button">Dark mode</button>
     </div>
   </header>
 
@@ -29,10 +28,9 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="tagline">Clothing for women</p>
+          <p class="tagline">Clotthes for women</p>
           <h1>Look good, feel good, be you.</h1>
-          <p>Pretty and affordable outfits for students, workers and every woman. Located at KNUST, Kumasi, and
-            delivering to you anywhere in Ghana.</p>
+          <p>Pretty and affordable outfits for students, workers and every woman. Located at KNUST, Kumasi, and delivering to you anywhere in Ghana.</p>
           <div class="hero-buttons">
             <a href="clothing.html" class="btn">See the clothes</a>
             <a href="contact.html" class="btn btn-outline">Message me</a>
@@ -48,11 +46,8 @@
       <div class="container about-grid">
         <h2>About Styled by Marion</h2>
         <div>
-          <p>Styled by Marion is a small clothing business run by a student at KNUST. I love fashion, and I love seeing
-            women feel confident in what they wear. That is why I bring together dresses, tops, skirts, trousers and
-            matching sets that look good without costing too much.</p>
-          <p>Whether you are dressing up for lectures, church, a birthday, a date night or a wedding, you will find
-            something here for you.</p>
+          <p>Styled by Marion is a small clothing business run by a student at KNUST. I love fashion, and I love seeing women feel confident in what they wear. That is why I bring together dresses, tops, skirts, trousers and matching sets that look good without costing too much.</p>
+          <p>Whether you are dressing up for lectures, church, a birthday, a date night or a wedding, you will find something here for you.</p>
         </div>
       </div>
     </section>
@@ -80,8 +75,7 @@
 
           <article class="info-card">
             <h3>How to order</h3>
-            <p>Pick an outfit on the Clothing page, then send me a message on WhatsApp with the name of the item and
-              your size.</p>
+            <p>Pick an outfit on the Clothing page, then send me a message on WhatsApp with the name of the item and your size.</p>
           </article>
         </div>
       </div>
@@ -94,7 +88,7 @@
 
         <div class="product-grid featured-grid">
           <article class="product">
-            <img src="images/wrap.jpeg" alt="Drawing of an orange and teal Ankara print wrap dress">
+            <img src="images/wrap.jpeg" alt="Ankara print wrap dress">
             <div class="product-info">
               <h3>Ankara Wrap Dress</h3>
               <p class="price">GH&#8373; 280</p>
@@ -103,7 +97,7 @@
           </article>
 
           <article class="product">
-            <img src="images/two set.jpeg" alt="Drawing of a beige linen crop top and matching skirt">
+            <img src="images/two set.jpeg" alt="a beige linen crop top and matching skirt">
             <div class="product-info">
               <h3>Linen Two-Piece Set</h3>
               <p class="price">GH&#8373; 320</p>
@@ -130,7 +124,7 @@
     <div class="container footer-inner">
       <div class="footer-about">
         <a href="index.html" class="logo">Styled <span>by</span> Marion</a>
-        <p>Clothing for Ghanaian women. KNUST, Kumasi. Delivery nationwide.</p>
+        <p>Clothing for women. KNUST, Kumasi. Delivery nationwide.</p>
       </div>
       <div>
         <h3>Pages</h3>
@@ -144,8 +138,7 @@
         <h3>Contact</h3>
         <ul>
           <li><a href="https://wa.me/233200644686" target="_blank" rel="noopener">WhatsApp: 020 064 4686</a></li>
-          <li><a href="https://www.snapchat.com/add/lordinamarion" target="_blank" rel="noopener">Snapchat:
-              @lordinamarion</a></li>
+          <li><a href="https://www.snapchat.com/add/lordinamarion" target="_blank" rel="noopener">Snapchat: @lordinamarion</a></li>
           <li><a href="mailto:lordinamarion@gmail.com">lordinamarion@gmail.com</a></li>
         </ul>
       </div>
@@ -153,6 +146,6 @@
     <p class="footer-bottom">&copy; 2026 Styled by Marion. All rights reserved.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
-
 </html>

@@ -12,13 +12,15 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">Styled <span>by</span> Marion</a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="clothing.html" aria-current="page">Clothing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button">Dark mode</button>
     </div>
   </header>
 
@@ -33,9 +35,18 @@
     <section class="section">
       <div class="container">
 
+        <div class="filter-bar" aria-label="Filter clothes by type">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="dresses" aria-pressed="false">Dresses</button>
+          <button class="filter-btn" type="button" data-filter="tops" aria-pressed="false">Tops &amp; Blazers</button>
+          <button class="filter-btn" type="button" data-filter="bottoms" aria-pressed="false">Skirts &amp; Trousers</button>
+          <button class="filter-btn" type="button" data-filter="sets" aria-pressed="false">Sets &amp; Jumpsuits</button>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite">Showing 10 of 10 items</p>
+
         <div class="product-grid">
           <article class="product" data-category="dresses">
-            <img src="images/wrap.jpeg" alt="ankara-wrap-dress">
+            <img src="images/wrap.jpeg" alt="Ankara print wrap dress">
             <div class="product-info">
               <p class="tag">Dress</p>
               <h2>Ankara Wrap Dress</h2>
@@ -45,7 +56,7 @@
           </article>
 
           <article class="product" data-category="dresses">
-            <img src="images/satin.jpeg" alt="satin-slip-dress">
+            <img src="images/satin.jpeg" alt=" a champagne satin slip dress with thin straps">
             <div class="product-info">
               <p class="tag">Dress</p>
               <h2>Champagne Satin Slip Dress</h2>
@@ -55,7 +66,7 @@
           </article>
 
           <article class="product" data-category="dresses">
-            <img src="images/black body con.jpeg" alt="Bodycon">
+            <img src="images/black body con.jpeg" alt="a fitted black midi dress">
             <div class="product-info">
               <p class="tag">Dress</p>
               <h2>Black Bodycon Midi Dress</h2>
@@ -65,7 +76,7 @@
           </article>
 
           <article class="product" data-category="tops">
-            <img src="images/top.jpeg" alt="Puff-Sleeve">
+            <img src="images/top.jpeg" alt="an ivory blouse with puffed sleeves and buttons">
             <div class="product-info">
               <p class="tag">Top</p>
               <h2>Ivory Puff-Sleeve Blouse</h2>
@@ -75,7 +86,7 @@
           </article>
 
           <article class="product" data-category="tops">
-            <img src="https://i.pinimg.com/736x/40/55/02/405502f98202f7048cb5cc6e9dcbdbf6.jpg" alt="Corset">
+            <img src="images/corset top.jpeg" alt="a black corset top with thin straps">
             <div class="product-info">
               <p class="tag">Top</p>
               <h2>Black Corset Top</h2>
@@ -85,7 +96,7 @@
           </article>
 
           <article class="product" data-category="bottoms">
-            <img src="images/maxi skirt.jpeg" alt="Maxi Skirt">
+            <img src="images/maxi skirt.jpeg" alt="a long gold-brown pleated skirt">
             <div class="product-info">
               <p class="tag">Skirt</p>
               <h2>Pleated Maxi Skirt</h2>
@@ -95,7 +106,7 @@
           </article>
 
           <article class="product" data-category="bottoms">
-            <img src="images/trousers.jpeg" alt="brown high-waisted wide-leg trousers">
+            <img src="images/trousers.jpeg" alt="A brown high-waisted wide-leg trousers">
             <div class="product-info">
               <p class="tag">Trousers</p>
               <h2>High-Waist Wide-Leg Trousers</h2>
@@ -105,17 +116,17 @@
           </article>
 
           <article class="product" data-category="sets">
-            <img src="images/two set.jpeg" alt="a beige linen crop top and matching skirt">
+            <img src="images/two set.jpeg" alt="A beach wear">
             <div class="product-info">
               <p class="tag">Set</p>
               <h2>Linen Two-Piece Set</h2>
               <p class="price">GH&#8373; 320</p>
-              <p class="product-desc">A beach wear for vacation.</p>
+              <p class="product-desc">A beach wear.</p>
             </div>
           </article>
 
           <article class="product" data-category="tops">
-            <img src="images/kente.jpeg" alt="a blazer with Kente pattern">
+            <img src="images/kente.jpeg" alt="Drawing of a blazer with Kente pattern">
             <div class="product-info">
               <p class="tag">Blazer</p>
               <h2>Kente-Trim Blazer</h2>
@@ -130,7 +141,7 @@
               <p class="tag">Jumpsuit</p>
               <h2>Wine Wide-Leg Jumpsuit</h2>
               <p class="price">GH&#8373; 300</p>
-              <p class="product-desc">A one-piece jumpsuit in a deep wine colour.</p>
+              <p class="product-desc">A one-piece jumpsuit in a deep wine colour, with a tie belt.</p>
             </div>
           </article>
         </div>
@@ -144,7 +155,7 @@
     <div class="container footer-inner">
       <div class="footer-about">
         <a href="index.html" class="logo">Styled <span>by</span> Marion</a>
-        <p>Clothing for Ghanaian women. KNUST, Kumasi. Delivery nationwide.</p>
+        <p>Clothing for women. KNUST, Kumasi. Delivery nationwide.</p>
       </div>
       <div>
         <h3>Pages</h3>
@@ -166,5 +177,6 @@
     <p class="footer-bottom">&copy; 2026 Styled by Marion. All rights reserved.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
